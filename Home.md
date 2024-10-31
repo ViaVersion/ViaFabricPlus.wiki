@@ -7,5 +7,5 @@ _The documentation itself is not hosted using GitHub wikis, check the quick acti
   - [the issue tracker](https://github.com/ViaVersion/ViaFabricPlus/issues) 
   - [the ViaVersion Discord](https://discord.gg/viaversion)
 
-- [Detailed guidelines for contributions as well as setting up a dev environment](https://github.com/ViaVersion/ViaFabricPlus/tree/main/docs/CONTRIBUTING.md)
+- [Detailed guidelines for contributions as well as setting up a dev environment](https://github.com/ViaVersion/ViaFabricPlus/tree/main/CONTRIBUTING.md)
 - [API and integration examples for developers](https://github.com/ViaVersion/ViaFabricPlus/tree/main/docs/DEVELOPER_API.md)
