@@ -1,11 +1,10 @@
-Welcome to the ViaFabricPlus wiki!
+## How to use
 
-_The documentation itself is not hosted using GitHub wikis, check the quick actions below._
+- [Step-by-step installation and usage guide](docs/USAGE.md)
+- Found a bug? Please report it on the [issue tracker](https://github.com/ViaVersion/ViaFabricPlus/issues)
+- Got questions? Join the [ViaVersion Discord](https://discord.gg/viaversion)
 
-- [A detailed guide on how to install and use the mod](https://github.com/ViaVersion/ViaFabricPlus/tree/main/docs/USAGE.md)
-- If you encounter any issues, please report them on either:
-  - [the issue tracker](https://github.com/ViaVersion/ViaFabricPlus/issues) 
-  - [the ViaVersion Discord](https://discord.gg/viaversion)
+## For Developers & Contributors
 
-- [Detailed guidelines for contributions as well as setting up a dev environment](https://github.com/ViaVersion/ViaFabricPlus/tree/main/CONTRIBUTING.md)
-- [API and integration examples for developers](https://github.com/ViaVersion/ViaFabricPlus/tree/main/docs/DEVELOPER_API.md)
+- [Contribution guide & dev setup](CONTRIBUTING.md)
+- [API docs & integration examples](docs/DEVELOPER_API.md)
